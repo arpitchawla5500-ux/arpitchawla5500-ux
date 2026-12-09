@@ -1,13 +1,13 @@
 # Hi, I'm Arpit Chawla 👋
 
-Computer Science (IT) Student at IIIT Lucknow specializing in **Competitive Programming**, **Data Structures & Algorithms**, and **AI/ML**.
+First-Year Computer Science (IT) Student at IIIT Lucknow passionate about **Competitive Programming**, **C++**, and **AI/ML**.
 
-## 🏆 Competitive Programming & Core Strengths
-- **Primary Language:** C++ (STL, Graph Algorithms, Dynamic Programming, Number Theory, Greedy)
-- **Problem Solving:** Focused on algorithmic optimization, time/space complexity analysis, and contest problem-solving
+## 🏆 Competitive Programming & Programming Skills
+- **Primary Language:** C++ (Arrays, Strings, Recursion, Number Theory, STL Basics)
+- **Focus Areas:** Problem Solving, Algorithmic Logic, C++ Programming, Web Fundamentals
 
-## 🛠 Tech Stack & Other Skills
-- **AI & Machine Learning:** Python, NumPy, Pandas, Scikit-Learn, Predictive Modeling
-- **Web Development:** HTML, CSS, JavaScript
+## 🛠 Tech Stack & Tools
+- **Languages:** C++, Python, HTML, CSS, JavaScript
+- **Interests:** Competitive Coding, Artificial Intelligence & Machine Learning
 - **Tools:** Git, GitHub, VS Code
 -
