@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Arpit Chawla 👋
 
-<!--
-**arpitchawla5500-ux/arpitchawla5500-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (IT) Student at IIIT Lucknow specializing in **Competitive Programming**, **Data Structures & Algorithms**, and **AI/ML**.
 
-Here are some ideas to get you started:
+## 🏆 Competitive Programming & Core Strengths
+- **Primary Language:** C++ (STL, Graph Algorithms, Dynamic Programming, Number Theory, Greedy)
+- **Problem Solving:** Focused on algorithmic optimization, time/space complexity analysis, and contest problem-solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack & Other Skills
+- **AI & Machine Learning:** Python, NumPy, Pandas, Scikit-Learn, Predictive Modeling
+- **Web Development:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+-
